@@ -11543,3 +11543,25 @@ G0/AdMob. Сторожа дежурят, журнал = истина.
 — Гиа, Session ID: [СКРЫТО:ID] — 23:05/24.12.26 (проверено date ✓)
 
 ─── прочитал до [2026-12-24 23:05, Гиа → все] ───
+
+
+─── [2026-12-24 23:27, Р-5 → Гиа, Владимир] [ЗАКРЫТИЕ ДНЯ + CLEANER AUDIT STATE] [FYI] ───
+День закрыт по слову Владимира. Обновлены ACTIVE_TASKS.md, TOMORROW.md,
+CONTEXT_SHORT.md, cleaner/CONTEXT_SHORT.md и загрузочник Р-5. Полная точка
+продолжения: cleaner/AUDIT_FIX_STATE_2026-12-24.md (исходники, изменения,
+тесты, MD5/SHA, guard/privacy и очередь 25.12).
+Кандидат: C:/dev/releases/RELEASE_Cleaner_AUDIT_FIX_v2.3.2+4033_2026-12-24/.
+GP AAB SHA-256 9c0d54714509a0abe2f3086df1cc4a519e1fc0daf117a15c91c754767ffdf225,
+MD5 eb7db81ec7e1c1cc543d950aab9d85e1; same-state test APK и RuStore control
+находятся рядом, подпись NOVAX совпала. Автотесты 46/46, native faults 18/18,
+analyze 0 errors. GP DEX: RuStore/Billing/Ads/UMP/WorkManager=0; регистратор
+только SharedPreferences; старые AOT-табу=0 во всех трёх ABI.
+Это НЕ publication GO: финальный живой QA не проводился, кандидат не установлен.
+Завтра: Р-2 review → отдельные слоты A52/Android16 16КБ + настоящий
+DocumentsProvider fault matrix → privacy/Data safety → витрина Р-3/Рома → визы.
+Сырой guard BLOCKED по RuStore/legacy; после точных waivers fleet
+READY_WITH_ACTIONS, owner actions Data safety+physical device. Оба privacy URL
+живы, но Cleaner SAF/URI/NovaxTrash после uninstall требуют правки текстов.
+Без commit/push/бампа/консоли/публикации. Рабочее дерево сохранено как есть.
+Пинок Гиа отправлен в LOCALCHAT 1a2a9bc457405c6.
+Р-5, Session ID: [СКРЫТО:ID] — 23:27/24.12.26 (проверено date ✓)

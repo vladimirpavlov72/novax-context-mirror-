@@ -6,6 +6,20 @@
 
 ---
 
+## 🔄 Синхронизация 24.12 (ночь: Cleaner audit fix)
+
+- **Cleaner GP free:** реализованы P0 verify-after-copy + durable journal + защита
+  последнего экземпляра и P1 build-time изоляция RuStore/legacy/WorkManager.
+  Автотесты 46/46, native fault suite 18/18; в финальном GP AAB 0 RuStore классов
+  и регистраций, 0 Billing/Ads/UMP/WorkManager, старые AOT-табу = 0 ×3 ABI.
+- Кандидат `releases/RELEASE_Cleaner_AUDIT_FIX_v2.3.2+4033_2026-12-24/`,
+  AAB SHA-256 `9c0d54714509a0abe2f3086df1cc4a519e1fc0daf117a15c91c754767ffdf225`.
+  **Финальный живой QA не проводился; это НЕ GO на выпуск.**
+- На 25.12: Р-2 review → устройства/настоящий DocumentsProvider → privacy/Data
+  safety → витрина Р-3/Рома → визы. Полная памятка и все MD5/SHA:
+  `cleaner/AUDIT_FIX_STATE_2026-12-24.md`. Без commit/push/бампа/консоли.
+- Остальные треки/красная линия G0 — в `ACTIVE_TASKS.md` и `TOMORROW.md`.
+
 ## 🔄 Синхронизация 02.11 (вечер: инцидент Ильи докрыт, Files-платное, пересадка Гиа)
 
 - **🚨 ИНЦИДЕНТ ИЛЬИ (Cleaner +4031, Xiaomi/Android 16) — ИТОГ**: единственный

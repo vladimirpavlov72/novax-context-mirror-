@@ -1,5 +1,23 @@
 # Cleaner — Quick Context
 
+## 🚀 Актуально на утро 25.12.2026 — GP free audit fix
+
+**Читать первым:** `cleaner/AUDIT_FIX_STATE_2026-12-24.md` — единственная полная
+точка продолжения с исходниками, хэшами, тестами и гейтами.
+
+- P0 verify-after-copy/journal/last-instance и P1 build-time изоляция реализованы.
+- Кандидат: `C:/dev/releases/RELEASE_Cleaner_AUDIT_FIX_v2.3.2+4033_2026-12-24/`.
+- GP AAB SHA-256 `9c0d54714509a0abe2f3086df1cc4a519e1fc0daf117a15c91c754767ffdf225`;
+  same-state test APK и RuStore control находятся рядом.
+- Автотесты 46/46 + native 18/18; GP DEX/AOT чистые. **Финальный живой QA ещё
+  НЕ проводился**, кандидат не установлен. Это не publication GO.
+- Завтра: Р-2 review → A52 + Android 16/16 КБ/настоящий SAF provider → privacy/
+  Data safety → витрина Р-3 и локализация Ромы → новые визы.
+- Нет commit/push/бампа/консоли. HEAD `0842f60` + большой сохраняемый worktree;
+  reset/clean/checkout запрещены. G0 для рекламы по-прежнему не закрыт.
+
+Ниже — старый RuStore/исторический контекст; он не отменяет текущий GP free трек.
+
 ## Status: v2.3.0+2030 (base) / arm64 4030 — на модерации RuStore с 20.10, auto 100% (эталон: CONTEXT_SHORT «Синхронизация 20.10»). v2.2.0+2027 (clean reminders) вошло в v2.3.0.
 
 Фича напоминаний (архивный TASK_CLEANER_CLEAN_REMINDERS.md, выполнено 15.10): workmanager (раз/сутки,
